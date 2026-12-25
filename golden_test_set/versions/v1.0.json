@@ -1,0 +1,9 @@
+{
+  "version": "v1.0",
+  "dataset_version": "v1.0",
+  "created_at": "2026-12-24",
+  "status": "draft",
+  "sample_count": 0,
+  "datasets": ["D01", "D02", "D03", "D04", "D05"],
+  "note": "首版黄金测试集尚未录入样本。样本须从各数据集独立选取并人工核验，不得复制样本凑数量，不得编造标签。"
+}

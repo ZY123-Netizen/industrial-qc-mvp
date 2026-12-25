@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Dataset
+datasets/*/raw/
+datasets/*/processed/
+
+# Logs and cache
+logs/
+cache/
+outputs/
+
+# Secrets
+.env
+*.pem

@@ -1,0 +1,17 @@
+# MVP 基线依赖（版本在实际接入时锁定，并记录到 experiments）
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+numpy>=1.24
+pandas>=2.0
+opencv-python>=4.9
+scikit-learn>=1.3
+PyYAML>=6.0
+torch>=2.1
+torchvision>=0.16
+ultralytics>=8.1
+librosa>=0.10
+soundfile>=0.12
+matplotlib>=3.8
+pytest>=8.0
+httpx>=0.27
